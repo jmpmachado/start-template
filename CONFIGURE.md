@@ -21,7 +21,7 @@ It runs only on pushes and pull requests, on Linux, with two parallel jobs:
 | Job | Validation |
 | :--- | :--- |
 | Web tooling | Node 26 install, lint, typecheck, Markdown lint, and tests |
-| .NET 9 | Restore, build, and test `tests/backend/backend.tests.csproj` |
+| .NET 10 | Restore, build, and test `tests/backend/backend.tests.csproj` |
 
 Dependabot, scheduled scans, PR-comment automation, and separate duplicate CI
 lanes are intentionally absent. Add any new remote automation only after an

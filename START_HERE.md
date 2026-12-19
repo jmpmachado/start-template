@@ -2,7 +2,7 @@
 
 5 steps from clone to first sprint for beginners.
 
-> 📖 **Full install guide:** [TOOLING_SETUP.md](TOOLING_SETUP.md) — Node.js, Python, and .NET 9 with winget one-liners, official download links, and troubleshooting.
+> 📖 **Full install guide:** [TOOLING_SETUP.md](TOOLING_SETUP.md) — Node.js, Python, and .NET 10 with winget one-liners, official download links, and troubleshooting.
 
 ---
 
@@ -10,7 +10,7 @@
 
 Check each tool. Install any that are missing.
 
-### Node.js ≥ 24 (mandatory — runs tests, lint, drift scanner)
+### Node.js ≥ 26 (mandatory — runs tests, lint, drift scanner)
 
 ```powershell
 node --version   # must be v24+
@@ -27,7 +27,7 @@ winget install --id OpenJS.NodeJS.LTS --accept-package-agreements
 
 ---
 
-### .NET 9 SDK (mandatory — builds backend API)
+### .NET 10 SDK (mandatory — builds backend API)
 
 ```powershell
 dotnet --version   # must be 9.x.x
@@ -35,7 +35,7 @@ dotnet --version   # must be 9.x.x
 
 If not installed:
 ```powershell
-winget install --id Microsoft.DotNet.SDK.9 --accept-package-agreements
+winget install --id Microsoft.DotNet.SDK.10 --accept-package-agreements
 # Open a new terminal, then: dotnet --version
 ```
 
@@ -100,7 +100,7 @@ Before writing any code, open and review:
 ## Step 5 — Run the stack (optional)
 
 ```powershell
-# Start the .NET 9 backend API
+# Start the .NET 10 backend API
 dotnet run --project src/backend/backend.csproj
 # Health check: https://localhost:5001/health
 # Hello endpoint: https://localhost:5001/api/hello
