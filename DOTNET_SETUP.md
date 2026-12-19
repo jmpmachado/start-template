@@ -167,7 +167,7 @@ dotnet --list-sdks          # see all installed SDKs
 dotnet --list-runtimes      # see all runtimes
 ```
 
-The project targets `net9.0`. If you need to downgrade to net8.0, change the TFM in `backend.csproj`:
+The project targets `net10.0`. If you need to downgrade to net8.0, change the TFM in `backend.csproj`:
 `xml
 <TargetFramework>net8.0</TargetFramework>  <!-- downgrade example -->
 ```
@@ -175,7 +175,7 @@ The project targets `net9.0`. If you need to downgrade to net8.0, change the TFM
 ### Build fails with `NETSDK1045`
 
 This error means the SDK version is lower than the TFM requires.
-Install .NET 9 SDK: `winget install --id Microsoft.DotNet.SDK.9`
+Install .NET 10 SDK: `winget install --id Microsoft.DotNet.SDK.10`
 
 ### Port 5001 already in use
 
@@ -189,10 +189,10 @@ dotnet run --project src/backend/backend.csproj --urls "https://localhost:5050"
 
 | Component | Minimum | Recommended | Notes |
 |---|---|---|---|
-| .NET SDK | 9.0.x (STS) | 9.0.x | net9.0 TFM — active |
+| .NET SDK | 10.0.x (LTS) | 10.0.x | net10.0 TFM — active |
 | VS2022 Build Tools | 17.8+ | 17.10+ | If no full VS |
 | VS2022 (full) | 17.8+ | 17.12+ | If already installed |
-| Windows | 10 1903+ | 11 22H2+ | Required for net9.0 |
+| Windows | 10 1903+ | 11 22H2+ | Required for net10.0 |
 
 ---
 

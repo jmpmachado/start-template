@@ -5,7 +5,7 @@
 ## TOOLING_NODE
 
 Node.js tooling is required for the HTML/CSS/JS frontend and repository quality
-checks. Use Node.js 24 or newer.
+checks. Use Node.js 26 or newer.
 
 ```env
 TOOLING_NODE=true
@@ -20,7 +20,7 @@ It runs only on pushes and pull requests, on Linux, with two parallel jobs:
 
 | Job | Validation |
 | :--- | :--- |
-| Web tooling | Node 24 install, lint, typecheck, Markdown lint, and tests |
+| Web tooling | Node 26 install, lint, typecheck, Markdown lint, and tests |
 | .NET 9 | Restore, build, and test `tests/backend/backend.tests.csproj` |
 
 Dependabot, scheduled scans, PR-comment automation, and separate duplicate CI
