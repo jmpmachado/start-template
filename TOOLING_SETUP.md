@@ -9,17 +9,17 @@
 
 | Tool | Why | Required? |
 |---|---|---|
-| **Node.js ≥ 24** | Runs `npm test`, `npm run lint` | ✅ **Mandatory** |
-| **.NET 9 SDK** | Builds and runs the backend API (`src/backend/`) | ✅ Mandatory for backend work |
+| **Node.js ≥ 26** | Runs `npm test`, `npm run lint` | ✅ **Mandatory** |
+| **.NET 10 SDK** | Builds and runs the backend API (`src/backend/`) | ✅ Mandatory for backend work |
 
 ---
 
-## §1 — Node.js ≥ 24 (Mandatory)
+## §1 — Node.js ≥ 26 (Mandatory)
 
 ### Check if already installed
 
 ```powershell
-node --version   # expected: v24.x.x or higher
+node --version   # expected: v26.x.x or higher
 npm --version    # expected: 10.x.x or higher
 ```
 
@@ -52,21 +52,21 @@ node --version
 ### Verify after install
 
 ```powershell
-node --version      # v24.x.x or higher
+node --version      # v26.x.x or higher
 npm --version       # 10.x.x or higher
 npx --version       # comes with npm
 ```
 
 ---
 
-## §2 — .NET 9 SDK (Mandatory for backend)
+## §2 — .NET 10 SDK (Mandatory for backend)
 
 See **[DOTNET_SETUP.md](DOTNET_SETUP.md)** for the full installation guide.
 
 Quick path if VS2022 is already installed:
 
 ```powershell
-winget install --id Microsoft.DotNet.SDK.9 --accept-package-agreements
+winget install --id Microsoft.DotNet.SDK.10 --accept-package-agreements
 # Open a new terminal, then:
 dotnet --version   # expected: 9.x.x
 ```
@@ -136,9 +136,9 @@ nvm install 24 && nvm use 24
 
 | Tool | Minimum | Recommended | Install command |
 |---|---|---|---|
-| Node.js | 24.x | 24.x LTS | `winget install OpenJS.NodeJS.LTS` |
+| Node.js | 26.x | 26.x LTS | `winget install OpenJS.NodeJS.LTS` |
 | npm | 10.x | bundled with Node | — |
-| .NET SDK | 9.0.x | 9.0.314 | `winget install Microsoft.DotNet.SDK.9` |
+| .NET SDK | 10.0.x | 10.0.x | `winget install Microsoft.DotNet.SDK.10` |
 | Windows | 10 1903+ | 11 22H2+ | — |
 
 ---

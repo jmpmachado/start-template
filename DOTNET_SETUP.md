@@ -1,6 +1,6 @@
 # DOTNET_SETUP.md — .NET & VS2022 Build Tools Setup
 
-> Prerequisites for building and running the `.NET 9` backend in this template.
+> Prerequisites for building and running the `.NET 10` backend in this template.
 > Estimated time: 10–15 minutes on a fresh machine.
 
 ---
@@ -10,10 +10,10 @@
 | Your situation | What to install |
 |---|---|
 | No VS2022, no .NET | Install **VS2022 Build Tools** (includes .NET SDK) — see §1 |
-| **VS2022 already installed** (Community / Pro / Enterprise) | Install **.NET 9 SDK standalone** only — see §2 ✅ |
+| **VS2022 already installed** (Community / Pro / Enterprise) | Install **.NET 10 SDK standalone** only — see §2 ✅ |
 | CI/CD agent (no GUI) | Install **VS2022 Build Tools + .NET SDK** silently — see §3 |
 
-> **This project**: VS2022 base is present → follow **§2** (standalone .NET 9 SDK).
+> **This project**: VS2022 base is present → follow **§2** (standalone .NET 10 SDK).
 
 ---
 
@@ -59,15 +59,15 @@ Start-Process -FilePath "$env:TEMP\vs_buildtools.exe" -ArgumentList `
 
 ---
 
-## §2 — VS2022 Already Installed: standalone .NET 9 SDK
+## §2 — VS2022 Already Installed: standalone .NET 10 SDK
 
 This is the recommended path when VS2022 (Community / Pro / Enterprise) is already present.
 
 ### Option A — winget (recommended)
 
 ```powershell
-# Install .NET 9 SDK
-winget install --id Microsoft.DotNet.SDK.9 --source winget --accept-package-agreements
+# Install .NET 10 SDK
+winget install --id Microsoft.DotNet.SDK.10 --source winget --accept-package-agreements
 
 # Verify (open a new terminal after install)
 dotnet --version          # should print 9.x.x
@@ -78,8 +78,8 @@ dotnet --list-sdks        # lists all installed SDKs
 
 | Package | URL |
 |---|---|
-| .NET 9 SDK (Windows x64) | <https://dotnet.microsoft.com/download/dotnet/9.0> |
-| Direct installer link | <https://builds.dotnet.microsoft.com/dotnet/Sdk/9.0.x/dotnet-sdk-9.0.x-win-x64.exe> |
+| .NET 10 SDK (Windows x64) | <https://dotnet.microsoft.com/download/dotnet/10.0> |
+| Direct installer link | <https://builds.dotnet.microsoft.com/dotnet/Sdk/10.0.x/dotnet-sdk-10.0.x-win-x64.exe> |
 
 Run the installer, accept defaults. Open a **new** terminal and run `dotnet --version`.
 
@@ -88,7 +88,7 @@ Run the installer, accept defaults. Open a **new** terminal and run `dotnet --ve
 1. Open **Visual Studio Installer**
 2. Click **Modify** on your VS2022 installation
 3. Select **ASP.NET and web development** workload
-4. Under **Individual components** → check **.NET 9 Runtime**
+4. Under **Individual components** → check **.NET 10 Runtime**
 5. Click **Modify** and wait
 
 ---
@@ -107,8 +107,8 @@ Start-Process -FilePath "$env:TEMP\vs_buildtools.exe" -ArgumentList `
   "--add", "Microsoft.VisualStudio.Component.NuGet.BuildTools" `
   -NoNewWindow -Wait
 
-# Install .NET 9 SDK separately for full CLI access
-winget install --id Microsoft.DotNet.SDK.9 --source winget `
+# Install .NET 10 SDK separately for full CLI access
+winget install --id Microsoft.DotNet.SDK.10 --source winget `
   --accept-package-agreements --accept-source-agreements --silent
 ```
 
@@ -116,7 +116,7 @@ winget install --id Microsoft.DotNet.SDK.9 --source winget `
 
 ## §4 — Verify the Full Backend Stack
 
-After installing .NET 9, run these commands from the repo root:
+After installing .NET 10, run these commands from the repo root:
 
 ```powershell
 # Check SDK version
@@ -193,6 +193,8 @@ dotnet run --project src/backend/backend.csproj --urls "https://localhost:5050"
 | VS2022 Build Tools | 17.8+ | 17.10+ | If no full VS |
 | VS2022 (full) | 17.8+ | 17.12+ | If already installed |
 | Windows | 10 1903+ | 11 22H2+ | Required for net10.0 |
+
+Visual Studio 2022 does not target `net10.0` inside the IDE: build with the `dotnet` CLI or use Visual Studio 2026.
 
 ---
 

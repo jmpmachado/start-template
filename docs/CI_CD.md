@@ -407,7 +407,7 @@ permissions:
 
 - `ci.yml`: Node tooling CI — lint + typecheck + test on Node 26.
 - `ci-matrix.yml`: Stack-aware orchestrator, routes to `ci-dotnet.yml` backend pipeline.
-- `ci-dotnet.yml`: .NET backend CI — restore + build + test on .NET 9.
+- `ci-dotnet.yml`: .NET backend CI — restore + build + test on .NET 10.
 - `security.yml`: npm audit + NuGet dependency vulnerability audits.
 - `risk-check.yml`: RFC YAML risk gate, blocks on score ≥ 60.
 - `pr-lint.yml`: Node.js EOL check + placeholder detection on PRs.

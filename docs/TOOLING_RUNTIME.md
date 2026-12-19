@@ -1,7 +1,7 @@
 # Tooling Runtime vs Project Runtime
 
 > This file clarifies the distinction between the **tooling runtime** (Node.js — used to run
-> lint, test, and CI scripts) and the **project runtime** (.NET 9 for the backend Minimal API
+> lint, test, and CI scripts) and the **project runtime** (.NET 10 for the backend Minimal API
 > and HTML5/CSS/JS for the frontend).
 
 ---
@@ -10,8 +10,8 @@
 
 | Layer | What it is | Required by |
 | :--- | :--- | :--- |
-| **Tooling runtime** | Node.js ≥ 24 | ESLint, Vitest, markdownlint-cli2, local template verification scripts |
-| **Project runtime** | .NET 9 SDK (Backend) & HTML5/CSS/JS (Frontend) | The actual application code |
+| **Tooling runtime** | Node.js ≥ 26 | ESLint, Vitest, markdownlint-cli2, local template verification scripts |
+| **Project runtime** | .NET 10 SDK (Backend) & HTML5/CSS/JS (Frontend) | The actual application code |
 
 The template ships Node.js tooling because it is the most portable scripting runtime for cross-platform CI.
 
@@ -34,7 +34,7 @@ The template ships Node.js tooling because it is the most portable scripting run
 
 ## Project Setup
 
-The template is configured out-of-the-box for a **.NET 9 Minimal API backend** and **HTML5/CSS/JS frontend**:
+The template is configured out-of-the-box for a **.NET 10 Minimal API backend** and **HTML5/CSS/JS frontend**:
 
 2. Build and run backend using `dotnet run` or `dotnet test`.
 3. Open the frontend directly via `src/frontend/index.html` (no complex build step required).

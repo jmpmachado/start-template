@@ -9,7 +9,7 @@
 
 ### What you need
 
-> 📖 **Full install guide:** [TOOLING_SETUP.md](TOOLING_SETUP.md) — Node.js and .NET 9 with winget one-liners and troubleshooting.
+> 📖 **Full install guide:** [TOOLING_SETUP.md](TOOLING_SETUP.md) — Node.js and .NET 10 with winget one-liners and troubleshooting.
 
 **Node.js tooling (governance, lint, tests) — mandatory:**
 
@@ -30,16 +30,16 @@ npm --version    # 10+
 
 > Full guide (nvm, manual download, troubleshooting): [TOOLING_SETUP.md §1](TOOLING_SETUP.md)
 
-**Backend (.NET 9) — mandatory for backend work:**
+**Backend (.NET 10) — mandatory for backend work:**
 
 | Tool | Minimum | Check | Install |
 | :--- | :--- | :--- | :--- |
-| .NET 9 SDK | 9.0.x | `dotnet --version` | See [DOTNET_SETUP.md](DOTNET_SETUP.md) §2 |
+| .NET 10 SDK | 10.0.x | `dotnet --version` | See [DOTNET_SETUP.md](DOTNET_SETUP.md) §2 |
 | VS2022 Build Tools | 17.8+ | `msbuild -version` | See [DOTNET_SETUP.md](DOTNET_SETUP.md) §1 |
 
 ```powershell
-# VS2022 already installed? Add .NET 9 SDK only:
-winget install --id Microsoft.DotNet.SDK.9 --accept-package-agreements
+# VS2022 already installed? Add .NET 10 SDK only:
+winget install --id Microsoft.DotNet.SDK.10 --accept-package-agreements
 # Open a new terminal, then verify:
 dotnet --version   # 9.x.x
 ```
