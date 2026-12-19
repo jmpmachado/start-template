@@ -39,7 +39,7 @@ def hint(dep: str) -> str:
     pip = "pip" if OS == "Windows" else "pip3"
     hints = {
         "python": {"Windows": "winget install Python.Python.3.12", "Linux": "sudo apt install python3", "Darwin": "brew install python@3.12"},
-        "node": {"Windows": "winget install OpenJS.NodeJS.LTS", "Linux": "nvm install 22", "Darwin": "brew install node@22"},
+        "node": {"Windows": "winget install OpenJS.NodeJS.LTS", "Linux": "nvm install 26", "Darwin": "brew install node@26"},
     }
     if dep in hints:
         return hints[dep].get(OS, f"install {dep}")
@@ -79,7 +79,7 @@ def main():
 
     if args.tooling_node:
         ok, ver = check_cmd("node")
-        if not report("Node.js >= 22", ok, ver if ok else "not found", required=True):
+        if not report("Node.js >= 26", ok, ver if ok else "not found", required=True):
             failures.append("node")
 
     print()

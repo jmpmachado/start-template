@@ -405,7 +405,7 @@ permissions:
 
 ## 14. Active Workflows — Quick Reference
 
-- `ci.yml`: Node tooling CI — lint + typecheck + test on Node 24.
+- `ci.yml`: Node tooling CI — lint + typecheck + test on Node 26.
 - `ci-matrix.yml`: Stack-aware orchestrator, routes to `ci-dotnet.yml` backend pipeline.
 - `ci-dotnet.yml`: .NET backend CI — restore + build + test on .NET 9.
 - `security.yml`: npm audit + NuGet dependency vulnerability audits.
